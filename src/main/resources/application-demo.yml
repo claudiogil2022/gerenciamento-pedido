@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+external:
+  system-a:
+    enabled: true
+  system-b:
+    enabled: true
+
+logging:
+  level:
+    com.almcom.gerenciamentopedido.external: INFO
+
